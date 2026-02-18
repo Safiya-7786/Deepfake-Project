@@ -1,0 +1,385 @@
+/* HERO SECTION */
+.hero {
+  height: 90vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  color: white;
+}
+
+/* Main Heading */
+.hero-title {
+  font-size: 56px;
+  font-weight: 700;
+  max-width: 900px;
+  margin-bottom: 20px;
+}
+
+/* Subtitle */
+.hero-subtitle {
+  font-size: 20px;
+  max-width: 750px;
+  margin-bottom: 35px;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* Button */
+.hero-btn {
+  padding: 14px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  background: white;
+  color: #1e3c72;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #f1f1f1;
+  transform: translateY(-3px);
+}
+/* HELP SECTION */
+.help-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f8f9fc;
+  min-height: 90vh;
+}
+
+.help-title {
+  font-size: 40px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.help-subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 60px;
+}
+
+/* Steps layout */
+.steps-container {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+/* Each card */
+.step-card {
+  max-width: 280px;
+  text-align: center;
+}
+
+/* Blue circle numbers */
+.step-circle {
+  width: 100px;
+  height: 100px;
+  background: #2563eb;
+  color: white;
+  font-size: 36px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 25px auto;
+}
+
+/* Step title */
+.step-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+/* Step description */
+.step-card p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+
+/* Page Background */
+.detect-page-wrapper {
+  min-height: 100vh;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+}
+
+/* Main Container */
+.detect-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Header */
+.detect-header {
+  margin-bottom: 50px;
+}
+
+.detect-title {
+  font-size: 2.7rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 10px;
+}
+
+.detect-subtitle {
+  font-size: 1.1rem;
+  color: #64748b;
+}
+
+/* Upload Section */
+.upload-section {
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+/* Upload Box Card */
+.upload-box-container {
+  border: 2px dashed #cbd5e1;
+  border-radius: 16px;
+  padding: 60px 20px;
+  background: #ffffff;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.upload-box-container:hover {
+  border-color: #2563eb;
+  transform: translateY(-4px);
+  box-shadow: 0 20px 50px rgba(37, 99, 235, 0.15);
+}
+
+/* Upload Icon */
+.upload-icon-svg {
+  width: 60px;
+  height: 60px;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+/* Upload Text */
+.upload-box-container h2 {
+  font-size: 1.6rem;
+  margin-bottom: 8px;
+  color: #0f172a;
+}
+
+.upload-box-container p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+/* Choose File Button */
+.choose-file-btn {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  display: inline-block;
+  transition: all 0.25s ease;
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.25);
+}
+
+.choose-file-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.35);
+}
+
+/* File Name */
+.file-name {
+  margin-top: 15px;
+  color: #2563eb;
+  font-weight: 500;
+}
+
+/* Analyze Button */
+.detect-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(34, 197, 94, 0.25);
+}
+
+.detect-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 35px rgba(34, 197, 94, 0.35);
+}
+
+/* Image Preview */
+.image-preview {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  object-fit: contain;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.image-preview:hover {
+  transform: scale(1.02);
+}
+
+/* Video Preview */
+.video-preview {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Loading Text */
+.loading-text {
+  color: #2563eb;
+  font-weight: 600;
+  margin: 20px 0;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;          /* set a fixed height */
+  z-index: 1000;
+  background-color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}  
+
+
+
+
+
+.app-footer a {
+  color: #93c5fd;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.app-footer a:hover {
+  color: #60a5fa;
+  text-decoration: underline;
+}
+
+.footer-separator {
+  color: #64748b;
+  margin: 0 10px;
+}
+
+.footer-tagline {
+  color: #cbd5e1;
+  font-weight: 400;
+}
+.app-footer {
+  padding: 15px 20px;
+  background-color: black;
+  color: #ffffff;
+  text-align: center;
+  font-size: 0.85rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+
+  position: sticky;    /* sticky footer */
+  bottom: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+
+
+
+/* Page Wrapper */
+.result-page-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 120px 20px 40px; /* top padding for navbar */
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  align-items: center;
+}
+
+/* Container */
+.result-container {
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Header */
+.result-header {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 30px;
+}
+
+/* Try Another Button */
+.try-again-btn {
+  margin-top: 40px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  border: none;
+  padding: 14px 36px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(34, 197, 94, 0.25);
+}
+
+.try-again-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 35px rgba(34, 197, 94, 0.35);
+}
+/* Make the page a column flex container so footer sticks at bottom */
+.detect-page-wrapper,
+.result-page-wrapper {
+  min-height: 100vh;            /* full viewport height */
+  display: flex;
+  flex-direction: column;
+  padding-top: 120px;           /* space for fixed navbar */
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+}
+
+/* Main content grows to fill space */
+.detect-container,
+.result-container {
+  flex: 1;                      /* this pushes footer to bottom if content is short */
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+
